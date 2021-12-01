@@ -25,7 +25,7 @@ Devuelve un objeto JSON con un código y un mensaje. Como por ejemplo:
     "data": "El usuario se creo exitosamente."
 }
 ```
-El código facilita la evaluación del estado de la respuesta en el front end. Un `"code"=0` significa un proceso éxitoso y `"code"=1` quiere decir que ocurrió algún tipo de error. 
+El código facilita la evaluación del estado de la respuesta en el front end. Un `"code":0` significa un proceso éxitoso y `"code":1` quiere decir que ocurrió algún tipo de error. 
 
 
 
