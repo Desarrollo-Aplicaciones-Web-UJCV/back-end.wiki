@@ -1,7 +1,16 @@
 # Aspectos generales
 Las url que se encuentran en esta wiki asume que la API se encuentra instalada localmente en la máquina de quien la ejecuta.
+
+Por implementaciones de seguridad, para realizar la consulta correctamente es necesario enviar a través de los headers de la peticion el token de autenticación. Se puede ver el uso de estos token en [esta pregunta de Stack Overflow](https://stackoverflow.com/questions/49121396/using-authorization-header-in-javascript)
+
 # Endpoints
 ***
+### Usuarios
+#### create
+`http://localhost/back-end/api/usuarios/create.php`<br>
+
+
+
 ### Compras
 #### Create
 `http://localhost/back-end/api/compras/create.php`<br>
@@ -16,4 +25,3 @@ Ejemplo:
     ]
 }
 ```
-Para realizar la consulta correctamente es necesario enviar a través de los headers de la peticion el token de autenticación. Se puede ver el uso de estos token en [este thread de Stack Overflow](https://stackoverflow.com/questions/49121396/using-authorization-header-in-javascript)
