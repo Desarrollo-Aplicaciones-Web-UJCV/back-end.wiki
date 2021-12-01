@@ -8,6 +8,16 @@ Por implementaciones de seguridad, para realizar la consulta correctamente es ne
 ### Usuarios
 #### create
 `http://localhost/back-end/api/usuarios/create.php`<br>
+Crea un nuevo usuario con los datos enviado en el body de una petición POST. Requiere un objeto como el siguiente:
+```json
+{
+    "nombre": "Francklin Marroquin",
+    "correo": "francklin.marroquin@ujcv.edu.hn",
+    "nombreUsuario": "frankujcv",
+    "clave": "frankujcv",
+    "idRol": 1
+}
+ ```
 
 
 
