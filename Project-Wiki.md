@@ -18,6 +18,14 @@ Crea un nuevo usuario con los datos enviado en el body de una petición POST. Re
     "idRol": 1
 }
  ```
+Devuelve un objeto JSON con un código y un mensaje. Como por ejemplo:
+```json
+{
+    "code": 0,
+    "data": "El usuario se creo exitosamente."
+}
+```
+El código facilita la evaluación del estado de la respuesta en el front end. Un `"code"=0` significa un proceso éxitoso y `"code"=1` quiere decir que ocurrió algún tipo de error. 
 
 
 
