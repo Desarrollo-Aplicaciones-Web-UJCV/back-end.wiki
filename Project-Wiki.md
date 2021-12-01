@@ -1,3 +1,5 @@
+# Aspectos generales
+Las url que se encuentran en esta wiki asume que la API se encuentra instalada localmente en la máquina de quien la ejecuta.
 # Endpoints
 ***
 ### Compras
