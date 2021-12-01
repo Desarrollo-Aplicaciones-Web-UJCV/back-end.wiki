@@ -1,4 +1,4 @@
 # Endpoints
 ***
-> compras
-- ask
+### Compras
+`http://localhost/back-end/api/compras/create.php`
