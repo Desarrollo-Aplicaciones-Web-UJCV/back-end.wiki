@@ -14,3 +14,4 @@ Ejemplo:
     ]
 }
 ```
+Para realizar la consulta correctamente es necesario enviar a través de los headers de la peticion el token de autenticación. Se puede ver el uso de estos token en [este thread de Stack Overflow](https://stackoverflow.com/questions/49121396/using-authorization-header-in-javascript)
