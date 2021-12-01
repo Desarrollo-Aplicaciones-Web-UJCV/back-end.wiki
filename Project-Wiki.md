@@ -1,7 +1,7 @@
 # Aspectos generales
 Las url que se encuentran en esta wiki asume que la API se encuentra instalada localmente en la máquina de quien la ejecuta.
 
-Por implementaciones de seguridad, para realizar la consulta correctamente es necesario enviar a través de los headers de la peticion el token de autenticación. Se puede ver el uso de estos token en [esta pregunta de Stack Overflow](https://stackoverflow.com/questions/49121396/using-authorization-header-in-javascript)
+Por implementaciones de seguridad, para realizar la consulta correctamente es necesario enviar a través de los headers de la peticion, el token de autenticación. Se puede ver el uso de estos tokens en [esta pregunta de Stack Overflow](https://stackoverflow.com/questions/49121396/using-authorization-header-in-javascript)
 
 # Endpoints
 ***
